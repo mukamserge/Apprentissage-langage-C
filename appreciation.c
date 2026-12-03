@@ -3,7 +3,7 @@
 int main(void){
     int c1,c2, n1, n2;
     float moyenne;
-    printf ("Entrer les notes et leurs coefficients");
+    printf ("Entrer les notes et leurs coefficients\n");
     scanf("%d %d %d %d", &n1,&c1,&n2,&c2);
     moyenne=(n1*c1+n2*c2)/(c1+c2);
     printf("votre moyenne est: %.2f\n", moyenne);
